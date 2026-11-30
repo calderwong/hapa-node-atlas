@@ -60,10 +60,11 @@ def main() -> int:
         errors.append(
             f"registry mismatch: missing={sorted(expected - actual)} extra={sorted(actual - expected)}"
         )
-    if len(expected) != 50:
-        errors.append(f"expected audited 50-repository checkpoint, got {len(expected)}")
-    if "50 public repos mapped" not in index:
-        errors.append("visible Atlas count is not synchronized to 50")
+    if len(expected) != len(registry["nodes"]):
+        errors.append("canonical registry contains duplicate repository URLs")
+    count = len(expected)
+    if f">{count} public repos mapped<" not in index or f">All {count} repositories " not in index:
+        errors.append(f"visible Atlas counts are not synchronized to {count}")
     if SCROLL_DEMO.rstrip("/") not in parser.links:
         errors.append("Atlas HTML is missing the Hapa Scroll Site live entry point")
     if entries_by_name.get("hapa-scroll-site", {}).get("demoUrl") != SCROLL_DEMO:

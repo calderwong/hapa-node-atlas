@@ -6,6 +6,8 @@ Current state: **First Pass / Prototype Stage**. The static Pages experience and
 
 Use the Atlas as one surface in Hapa's artist kit: apps and nodes are prepared paints and work surfaces, Cards are reusable swatches and recipes, agents are paintbrushes, and protocols preserve attribution, custody, and reversibility. Pick a nearby repository as a jump-off point, inspect its status and authority, adapt it to the new problem, verify the result, and preserve useful evidence.
 
+See the [source guide](docs/INDEX.md) for the main static files and evidence limits.
+
 ## Continue exploring
 
 - [Hapa Awesome](https://github.com/calderwong/hapa-awesome) — canonical public repository directory and first-entry guide.

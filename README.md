@@ -29,7 +29,7 @@ See the [source guide](docs/INDEX.md) for the main static files and evidence lim
 - Hapa Dev Proto
 - Overwatch Kanban board atlas with ecosystem and node-specific board snapshots
 - Hapa Node Space 3D graph and flow playback
-- Complete 50-repository public Hapa index, synchronized with Hapa Awesome
+- 54-repository public Hapa index, synchronized with Hapa Awesome
 
 ## Participation
 

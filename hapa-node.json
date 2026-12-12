@@ -1,0 +1,7 @@
+{
+  "id": "hapa-node-atlas",
+  "name": "Hapa Node Atlas",
+  "intention": "Provide a static overview of Hapa nodes, their demonstrations and published relationships.",
+  "kind": "source-reference",
+  "stage": "documentation"
+}

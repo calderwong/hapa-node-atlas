@@ -1,5 +1,7 @@
 # AGENTS.md
 
+**Deprecated on December 25, 2026, on Calder's word.** Do not add to this Atlas or synchronize it. New work belongs in [Hapa Constellations](https://github.com/calderwong/hapa-ecosystem-flowcraft) or the [Living Resume](https://github.com/calderwong/hapa-living-resume). Do not put AI conversations into `nodes/character-sheet`.
+
 ## Repository role
 
 `hapa-node-atlas` is a public visual directory and brochure for Hapa. It embeds selected static app surfaces and must provide a direct route to every repository in Hapa Awesome's canonical public registry. It does not own the runtime, maturity, permissions, records, or license of a linked capability.

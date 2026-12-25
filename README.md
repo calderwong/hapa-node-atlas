@@ -1,5 +1,11 @@
 # Hapa Node Atlas
 
+> [!WARNING]
+> **Deprecated on December 25, 2026.** This Atlas stays online as it is and is no longer updated. Please go to:
+>
+> - **[Living Resume](https://calderwong.github.io/hapa-living-resume/)**: Calder Wong's work, skills and history ([repository](https://github.com/calderwong/hapa-living-resume))
+> - **[Hapa Constellations](https://calderwong.github.io/hapa-ecosystem-flowcraft/Hapa-Constellations/)**: the map of Hapa today, with every node, its connections and a tour ([repository](https://github.com/calderwong/hapa-ecosystem-flowcraft))
+
 Static Atlas for the public Hapa ecosystem: a local-first AI and worldbuilding protocol made of cooperating nodes. It embeds public node surfaces, the 2D and 3D graph views, and the wider public Hapa source map.
 
 Current state: **First Pass / Prototype Stage**. The static Pages experience and linked repositories are public discovery surfaces, not guarantees of stability, compatibility, uptime, production support, fitness, partnership, or licensing. A narrower maturity statement applies only to the capability and evidence named by its owning repository.
@@ -22,7 +28,7 @@ Use the Atlas as one surface in Hapa's artist kit: apps and nodes are prepared p
 
 ## Included Nodes
 
-- Hapa Character Sheet
+- Hapa Character Sheet (also deprecated)
 - Hapa Second Brain
 - Hapa Dev Proto
 - Overwatch Kanban board atlas with ecosystem and node-specific board snapshots

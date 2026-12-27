@@ -56,3 +56,7 @@ python3 -m http.server 8127 --bind 127.0.0.1
 ```
 
 Then open [http://127.0.0.1:8127/](http://127.0.0.1:8127/).
+
+## License
+
+[MIT](LICENSE): free to use, change and sell. The notice stays with it. Who made it, what is in it from others and what is not given: [NOTICE.md](NOTICE.md). Why this license: [Licenses and credit](https://github.com/calderwong/hapa/blob/main/docs/LICENSING.md).

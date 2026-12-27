@@ -1,0 +1,39 @@
+{
+  "schema": "hapa.credit/1",
+  "name": "Hapa Node Atlas",
+  "what": "A picture book of the Hapa nodes with small live views. No longer kept up: Hapa Constellations took its place",
+  "shelf": "prototype",
+  "license": "MIT",
+  "elsewhere": [],
+  "reserved": [
+    "The name Hapa and its signs",
+    "Music, pictures and Avatars as characters, unless their own Card says otherwise",
+    "nodes/hapa-dev-proto-renderer/**: a built copy of another app with libraries of others in it. Each keeps its own license, among them @imgly/background-removal by IMG.LY (AGPL-3.0), Mermaid, Cytoscape.js, ONNX Runtime and gif.js (MIT)",
+    "What nodes/character-sheet tells about Calder Wong as a person"
+  ],
+  "link": "https://github.com/calderwong/hapa-node-atlas",
+  "holds": [
+    {
+      "name": "Hapa.ai / Calder Wong"
+    }
+  ],
+  "made": [
+    {
+      "who": "Calder Wong",
+      "did": "the idea, the direction and the decisions",
+      "shows": "20 commits by December 27, 2026"
+    },
+    {
+      "who": "Claude Opus 5.6",
+      "did": "wrote along",
+      "shows": "2 commits by December 27, 2026"
+    }
+  ],
+  "contains": [],
+  "learned_from": [],
+  "parents": [],
+  "gaps": [
+    "Which agent wrote which part before December 2026: most commits carry only the name of Calder Wong",
+    "Who taught the ideas in it: nobody has linked that here yet"
+  ]
+}
